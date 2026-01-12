@@ -1,0 +1,7 @@
+{
+  "name": "Upstate Titans Green Cycle",
+  "description": "An eco-conscious platform to find and navigate to cannabis packaging and hardware recycling centers, powered by Gemini Maps Grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
